@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electra - Premium Electronics & Gadgets</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    
+    <style>
+
+        /* Custom styles for the Inter font and smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            scroll-behavior: smooth;
+        }
+         
+        .hero-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #172554 100%);
+            color: white;
+            padding: 8rem 0;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        /* --- Professional Mobile Menu Transition --- */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, border-top 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+            border-top: none; /* Initially no border */
+        }
+        #mobile-menu.mobile-menu-open {
+            max-height: 300px; /* Sufficient height for all links */
+            border-top: 1px solid #e5e7eb; /* Add border when open */
+        }
+    </style>
+</head>
+<body>
+<script>
+document.getElementById("searchInput").addEventListener("keyup", function () {
+
+    let filter = this.value.toLowerCase();
+    let products = document.querySelectorAll(".product-card");
+
+    products.forEach(product => {
+        let name = product.querySelector(".product-name").textContent.toLowerCase();
+
+        if (name.includes(filter)) {
+            product.style.display = "block";
+        } else {
+            product.style.display = "none";
+        }
+    });
+
+});
+</script>
+
+
+
+   
+        <!-- ⭐ HORIZONTAL AUTO MOVING PRODUCT SLIDER -->
+<<section class="py-10 bg-white">
+    <h2 class="text-3xl font-bold text-center mb-6">🔥 Trending Products</h2>
+
+    <style>
+        .horizontal-slider-container {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .horizontal-slider-track {
+            display: flex;
+            gap: 20px;
+            animation: slide-horizontal 18s linear infinite;
+        }
+
+        @keyframes slide-horizontal {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .h-product-card {
+            width: 280px;
+            background: white;
+            padding: 16px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            display: inline-block;
+            white-space: normal;
+        }
+
+        .h-product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .h-product-img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+    </style>
+
+    <div class="horizontal-slider-container">
+        <div class="horizontal-slider-track">
+
+            <!-- ⭐ PRODUCT 1 -->
+            <div class="h-product-card">
+                <img src="lgw.jpeg" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">LG 7 kg Front Load</h3>
+                <p class="text-gray-500">Energy efficient, silent.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹26,490</p>
+            </div>
+
+            <!-- ⭐ PRODUCT 2 -->
+            <div class="h-product-card">
+                <img src="lgw2.png" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">LG 13 kg Top Load</h3>
+                <p class="text-gray-500">AI Direct Drive, Wi-Fi.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹40,990</p>
+            </div>
+
+            <!-- ⭐ PRODUCT 3 -->
+            <div class="h-product-card">
+                <img src="lgw3.png" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">LG 7 kg Top Load</h3>
+                <p class="text-gray-500">TurboDrum, Smart Inverter.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹19,690</p>
+            </div>
+
+            <!-- ⭐ PRODUCT 4 -->
+            <div class="h-product-card">
+                <img src="lgw4.jpeg" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">Samsung 7kg EcoBubble</h3>
+                <p class="text-gray-500">Deep cleaning technology.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹18,490</p>
+            </div>
+
+            <!-- ⭐ PRODUCT 5 -->
+            <div class="h-product-card">
+                <img src="lgw5.png" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">Samsung Front Load</h3>
+                <p class="text-gray-500">Hygienic wash & heater.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹30,990</p>
+            </div>
+
+            <!-- ⭐ PRODUCT 6 -->
+            <div class="h-product-card">
+                <img src="lgw6.png" class="h-product-img">
+                <h3 class="product-name text-xl font-semibold mt-3">LG 7kg Front Load</h3>
+                <p class="text-gray-500">Silent motor, high efficiency.</p>
+                <p class="text-indigo-600 font-bold text-xl mt-2">₹26,490</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-gray-800 mb-10 text-center">
+                             
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="UltraBook Pro 14 Laptop"**>
+                        <img src="washing1.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Laptop" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 7 kg Front Load Washing Machine FHB1207Z2W</h3>
+                        <p class="text-gray-500 mb-3">7 kg capacity, energy efficient, front load design — good for small–medium households.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹26,490</span>
+                            <button data-product="UltraBook Pro 14" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Aura Noise Cancelling Headphones"**>
+                        <img src="washing2.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/9333ea/ffffff?text=Placeholder';" alt="Headphones" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 13 kg Top Load Washing Machine THD13SWP</h3>
+                        <p class="text-gray-500 mb-3">Large 13 kg capacity, AI Direct Drive (efficient washing & energy saving), Wi-Fi connectivity, 5-star energy rating — suitable for big families.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹40,990</span>
+                            <button data-product="Aura ANC Headphones" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Verve Smartband 3 Smartwatch"**>
+                        <img src="washing31.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/059669/ffffff?text=Placeholder';" alt="Smartwatch" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 7 kg Fully Automatic Top Load Washing Machine T70VBMB4ZD</h3>
+                        <p class="text-gray-500 mb-3">Smart Inverter motor (quiet + durable), TurboDrum for strong cleaning, multiple wash programs — balanced for everyday use for small families.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹19,690</span>
+                            <button data-product="Verve Smartband 3" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Samsung Washing Machine"**>
+                        <img src="washing4.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Washing Machine" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900"> Samsung 7 kg 5 Star Fully Automatic Top Load Washing Machine</h3>
+                        <p class="text-gray-500 mb-3">7 kg capacity; uses EcoBubble technology — creates bubbles for deep, gentle cleaning; energy-efficient; good for small families or couples.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹18,490</span>
+                            <button data-product="Samsung EcoWash 8kg" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="LG Washing Machine"**>
+                        <img src="washing5jpeg.webp" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Washing Machine" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Samsung 7 kg Fully Automatic Front Load Washing Machine WW70</h3>
+                        <p class="text-gray-500 mb-3">Front-load, built-in heater, EcoBubble, hygienic wash programs — effective for regular clothes washing.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹30,990</span>
+                            <button data-product="LG SmartInverter 7kg" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Whirlpool Washing Machine"**>
+                        <img src="washing5.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Washing Machine" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Samsung 8 kg 5 Star Inverter Fully Automatic Top Load Washing Machine</h3>
+                        <p class="text-gray-500 mb-3">8 kg capacity top loader — good mid-range option for small to medium families.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹19,490</span>
+                            <button data-product="Whirlpool 6th Sense 9kg" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Samsung 4K TV"**>
+                        <img src="tv1.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="4K TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Sony BRAVIA 2 4K Ultra HD Smart LED Google TV</h3>
+                        <p class="text-gray-500 mb-3">strong all‑rounder: 4K, Smart Google TV, good picture quality and reliability; great if you want a balanced, dependable TV..</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹14,490</span>
+                            <button data-product="Samsung QLED 55-inch" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="LG OLED TV"**>
+                        <img src="tv2.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/9333ea/ffffff?text=Placeholder';" alt="OLED TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG UA8350 4K Ultra HD Smart WebOS TV</h3>
+                        <p class="text-gray-500 mb-3">from a major brand with a stable OS (WebOS) and good overall performance; a good mid‑range choice for everyday use.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹20,348</span>
+                            <button data-product="LG G1 Series OLED" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Sony Smart TV"**>
+                        <img src="tv3.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/059669/ffffff?text=Placeholder';" alt="Sony TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">TCL 4K Ultra HD LED Smart Google TV with HDR10+</h3>
+                        <p class="text-gray-500 mb-3">budget‑friendly but still offers 4K + HDR support, ideal if you want a decent TV without spending a lot.
+.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹17,348</span>
+                            <button data-product="Sony Bravia 40-inch" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="TCL 8K TV"**>
+                        <img src="tv4.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="8K TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">iFFalcon Q73 50" QLED 4K Smart TV</h3>
+                        <p class="text-gray-500 mb-3">a QLED 4K option with vibrant colors and good contrast, good for bright rooms or general entertainment .</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹23,000</span>
+                            <button data-product="TCL Mini-LED 8K" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Hisense Smart TV"**>
+                        <img src="tv5.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Hisense TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Haier Ultra HD 4K LED Smart Google TV</h3>
+                        <p class="text-gray-500 mb-3">a reasonably priced Smart 4K TV with modern connectivity — good for basic streaming & TV watching needs.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹20,999</span>
+                            <button data-product="Hisense ULED 50-inch" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Toshiba TV"**>
+                        <img src="tv6.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Toshiba TV" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Samsung The Frame QLED 4K Smart TV LS03F</h3>
+                        <p class="text-gray-500 mb-3">stylish design (fits like a frame), good picture and smart features; nice if you care about aesthetics + performance.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹20,348</span>
+                            <button data-product="Toshiba Fire TV 32-inch" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Samsung Double Door Refrigerator"**>
+                        <img src="f1.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Refrigerator" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 185 L 5‑Star Single Door Refrigerator GL-D201ASBU</h3>
+                        <p class="text-gray-500 mb-3">Compact and energy-efficient; good for 1–2 people or small kitchens.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹16,740</span>
+                            <button data-product="Samsung Double Door" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="LG Side-by-Side Refrigerator"**>
+                        <img src="f2.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/9333ea/ffffff?text=Placeholder';" alt="Side-by-Side" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Samsung 467 L 3‑Star Convertible Double Door Refrigerator</h3>
+                        <p class="text-gray-500 mb-3">Mid-sized fridge with convertible storage — suitable for small/medium families with growing needs.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹20,350</span>
+                            <button data-product="LG Side-by-Side" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Whirlpool Single Door Refrigerator"**>
+                        <img src="f3.ppng.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/059669/ffffff?text=Placeholder';" alt="Single Door" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 340 L Frost Free 3‑Star Double Door Refrigerator GL-B382D</h3>
+                        <p class="text-gray-500 mb-3">Balanced option: good capacity, frost-free convenience and energy efficiency — ideal for 3–4 member families.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹20,670</span>
+                            <button data-product="Whirlpool Single Door" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Haier French Door Refrigerator"**>
+                        <img src="f4.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="French Door" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Haier Side‑by‑Side Refrigerator HRS-682SWDU1</h3>
+                        <p class="text-gray-500 mb-3">Larger fridge with water dispenser and freshness tech — for bigger families or frequent cooking/food storage.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹19,000</span>
+                            <button data-product="Haier French Door" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Godrej Refrigerator"**>
+                        <img src="f5.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Godrej Fridge" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">LG 655 L Side‑by‑Side Refrigerator</h3>
+                        <p class="text-gray-500 mb-3">Spacious and feature-rich, suitable for large families or heavy usage.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹11,992</span>
+                            <button data-product="Godrej Direct Cool" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="BOSCH Fridge"**>
+                        <img src="f6.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="BOSCH Fridge" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">Samsung 809 L Frost‑Free French Door Refrigerator RF71DB9950QD/TL</h3>
+                        <p class="text-gray-500 mb-3">Premium, high-capacity choice; excellent if you need huge storage (big family, bulk buying, meal prep).</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹22,897</span>
+                            <button data-product="BOSCH Multi-Door" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Natraj Atta Chakki"**>
+                        <img src="attachaki1.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Placeholder';" alt="Atta Chakki" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">NATraj Smart Flour Mill Machine AC109</h3>
+                        <p class="text-gray-500 mb-3">A reliable mid-range flour mill; good for regular home use and multi-grain grinding.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹12,500</span>
+                            <button data-product="Natraj Atta Chakki" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Stonewell Atta Chakki"**>
+                        <img src="attachaki2.1.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/9333ea/ffffff?text=Placeholder';" alt="Atta Chakki" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">CLASSIC Atta Chakki 2IN1 Fully Automatic Domestic Flour Mill</h3>
+                        <p class="text-gray-500 mb-3">Convenient “2-in-1” model, often with fine/coarse flour adjustment and suitable for small to medium families.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹14,000</span>
+                            <button data-product="Stonewell Flour Mill" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card product-card bg-gray-50 p-6 rounded-2xl shadow-lg border border-gray-100" **data-product-name="Shakti Atta Chakki"**>
+                        <img src="attachaki3.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/059669/ffffff?text=Placeholder';" alt="Atta Chakki" class="w-full h-48 object-cover mb-4 rounded-xl">
+                        <h3 class="text-xl font-semibold text-gray-900">ShreejiFine Hexagon Automatic Flour Mill Machine</h3>
+                        <p class="text-gray-500 mb-3">Premium pick with efficient automation, good for those who want minimal effort and high-quality flour.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">₹14,500</span>
+                            <button data-product="Shakti Mini Flour Mill" class="add-to-cart-btn bg-indigo-600 text-white text-sm font-medium py-2 px-4 rounded-lg hover:bg-indigo-700 transition duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Toggle mobile menu
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('mobile-menu-open');
+        });
+
+        // 1. Get all necessary elements
+        const desktopSearch = document.getElementById('desktop-search-input');
+        const mobileSearch = document.getElementById('mobile-search-input');
+        // Get all product cards in the main section
+        const productCards = document.querySelectorAll('.product-card');
+
+        /**
+         * Filters the products based on the search term.
+         * @param {string} searchTerm - The text entered in the search bar.
+         */
+        function filterProducts(searchTerm) {
+            // Convert search term to lowercase for case-insensitive search
+            const lowerCaseSearchTerm = searchTerm.toLowerCase().trim();
+
+            // Iterate over each product card
+            productCards.forEach(card => {
+                // Get the product name from the data-product-name attribute
+                const productName = card.getAttribute('data-product-name').toLowerCase();
+                
+                // Get the text from the product title and description
+                const productTitle = card.querySelector('h3').textContent.toLowerCase();
+                const productDescription = card.querySelector('p').textContent.toLowerCase();
+
+                // Check if the search term is found in the name, title, or description
+                const isMatch = productName.includes(lowerCaseSearchTerm) || 
+                                productTitle.includes(lowerCaseSearchTerm) ||
+                                productDescription.includes(lowerCaseSearchTerm);
+
+                // Show or hide the card based on the match result
+                if (isMatch) {
+                    card.style.display = 'block'; // Show the card
+                } else {
+                    card.style.display = 'none'; // Hide the card
+                }
+            });
+        }
+
+        // 2. Attach the filter function to the desktop search input's 'input' event
+        desktopSearch.addEventListener('input', function() {
+            filterProducts(this.value);
+            // Optionally sync mobile search input
+            mobileSearch.value = this.value; 
+        });
+
+        // 3. Attach the filter function to the mobile search input's 'input' event
+        mobileSearch.addEventListener('input', function() {
+            filterProducts(this.value);
+            // Optionally sync desktop search input
+            desktopSearch.value = this.value;
+        });
+        
+        // 4. Additionally, you should make sure you have data-product-name attributes 
+        //    on ALL your product cards for best results. I added some to the example products.
+        //    For example: 
+        //    <div class="card product-card..." data-product-name="UltraBook Pro 14 Laptop">
+        
+    </script>
+
+/body>
+  <!-- Footer -->
+  <footer class="bg-teal-600 text-white text-center py-4">
+    <p>&copy; 2025 Electra Electronics | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
